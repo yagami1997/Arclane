@@ -242,6 +242,10 @@ DOMAIN-SUFFIX,kilocode.ai
 DOMAIN,auto-routing.kiloapps.io
 DOMAIN,events.kiloapps.io
 
+# > OpenCode (website, Console API, inference, and model catalog)
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,models.dev
+
 # > Codeium
 DOMAIN-SUFFIX,codeium.com
 
