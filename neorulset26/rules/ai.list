@@ -136,6 +136,17 @@ DOMAIN-SUFFIX,together.xyz
 # > Groq
 DOMAIN-SUFFIX,groq.com
 
+# > NVIDIA NIM (hosted inference)
+DOMAIN,integrate.api.nvidia.com
+DOMAIN,inference-api.nvidia.com
+DOMAIN,ai.api.nvidia.com
+DOMAIN,health.api.nvidia.com
+DOMAIN,climate.api.nvidia.com
+DOMAIN,optimize.api.nvidia.com
+#   Cloud Functions: asset registration, result polling, and gRPC inference
+DOMAIN,api.nvcf.nvidia.com
+DOMAIN,grpc.nvcf.nvidia.com
+
 # > OpenRouter (API Gateway)
 DOMAIN-SUFFIX,openrouter.ai
 
