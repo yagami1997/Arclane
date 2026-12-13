@@ -38,9 +38,8 @@ DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+# Keep Open VSX with Antigravity. Microsoft owns the VS Code gallery and CDN.
 DOMAIN-SUFFIX,open-vsx.org
-DOMAIN-SUFFIX,vscode-cdn.net
-DOMAIN-SUFFIX,vsassets.io
 
 # > Gmail / Email
 DOMAIN-SUFFIX,gmail.com
