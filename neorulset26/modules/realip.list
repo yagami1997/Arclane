@@ -12,7 +12,7 @@
 # Connectivity Detection
 captive.apple.com
 www.itools.info
-www.gstatic.com
+# Keep www.gstatic.com on normal DNS for Google UI assets and proxy probes.
 clients3.google.com
 connectivitycheck.gstatic.com
 connectivitycheck.android.com

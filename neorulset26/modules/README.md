@@ -47,13 +47,14 @@ disable Enhanced Mode and does not globally replace Surge's Fake IP design.
 
 ## Catalog Scope
 
-Version 2.2.0 contains 216 unique host tokens:
+Version 2.2.2 contains 220 unique host tokens.
 
-- 102 established compatibility tokens migrated from the maintained profile
+- 101 established compatibility tokens migrated from the maintained profile
   baseline;
 - 71 verified Feishu, Lark, Doubao, and product-qualified CDN/CNAME tokens;
 - the exact `auth.openai.com` OAuth endpoint for SSRF-sensitive token exchange;
 - `catalog.openclaw.ai` and `clawhub.ai` for OpenClaw hosted catalogs;
+- three weather hosts and two DNS-over-HTTPS endpoints;
 - 40 preventive AI product tokens requested by the maintainer: ChatGPT/OpenAI,
   Claude/Anthropic, Gemini/AI Studio, Grok/xAI, Perplexity, DeepSeek, Qwen, and
   Kimi/Moonshot. Doubao coverage already exists in the verified product section.
@@ -190,6 +191,15 @@ rule merely to satisfy the standalone checker.
 
 ## Changelog
 
+### December 13, 2026 (PST)
+
+- Removed `www.gstatic.com` from both Real IP modules in v2.2.2. Google Maps,
+  Gemini, and Google sign-in load scripts from this host. A locally selected
+  CDN address can be unreachable from the proxy exit.
+- Keep `http://www.gstatic.com/generate_204` as a proxy test URL. Remove the
+  exact host from `skip-proxy` and any `server:system` mapping in the profile.
+  The dedicated `connectivitycheck.gstatic.com` exception remains in place.
+
 ### September 23, 2026 (PDT)
 
 - Released v2.2.0 with 216 shared host tokens: 40 preventive AI product entries.
@@ -250,4 +260,4 @@ rule merely to satisfy the standalone checker.
 
 ---
 
-*Last updated: September 23, 2026 (PDT, America/Los_Angeles)*
+*Last updated: December 13, 2026 (PST, America/Los_Angeles)*

@@ -165,7 +165,7 @@ Representative maintained files include:
 - `neorulset26/modules/realip-ios.sgmodule`
 - `neorulset26/modules/realip.list`
 
-The v2.2.0 Real IP modules share 216 host tokens, including a maintainer-requested
+The v2.2.2 Real IP modules share 220 host tokens, including a maintainer-requested
 preventive AI product-domain baseline with no new routing overrides. Exact OpenClaw model and
 plugin catalog exceptions return real DNS answers while preserving the main
 profile's routing and application SSRF checks. The [module README](./neorulset26/modules/README.md)
@@ -216,7 +216,13 @@ If you are operating in a regulated environment, under enterprise security contr
 
 ## Changelog
 
-### Latest: October 11, 2026 (PDT)
+### Latest: December 13, 2026 (PST)
+
+- Real IP v2.2.2 restores normal DNS handling for `www.gstatic.com` on macOS
+  and iOS/iPadOS so proxies can resolve Google interface assets by hostname.
+  The existing `/generate_204` proxy test URL still works.
+
+### October 11, 2026 (PDT)
 
 - Added exact `always-real-ip` exceptions for `hk-hkg.doh.sb` and
   `public.dns.iij.jp` to both macOS and iOS/iPadOS Real IP modules.
@@ -509,6 +515,6 @@ To my friends at Kyoto University, thank you for the kindness, encouragement, an
     <br><br>
     <sub>Copyright © 2023-2026 YAGAMI</sub>
     <br>
-    <sub>Last updated: October 11, 2026 (PDT, America/Los_Angeles)</sub>
+    <sub>Last updated: December 13, 2026 (PST, America/Los_Angeles)</sub>
   </p>
 </div>
